@@ -12,6 +12,10 @@ Community pantry distribution often depends on paper lists, manual counting, and
 
 PantryPass PH turns aid packs into Stellar testnet credits. One PANTRY credit represents one aid pack, such as rice, food, hygiene supplies, medicine, school supplies, or emergency relief.
 
+## How It Works
+
+An organizer connects a Freighter testnet wallet, creates an aid campaign, adds beneficiary wallet addresses, and issues PANTRY credits. Beneficiaries connect their own Freighter wallets, accept the PANTRY trustline, view eligible campaign credits, and redeem credits for aid packs. The app stores the campaign state in LocalStorage and records Stellar testnet transaction hashes for issuance, trustline setup, and redemption proof.
+
 ## Philippines Context
 
 The MVP is designed for local community aid workflows in the Philippines, especially barangay and volunteer-led relief drives serving vulnerable families after flooding, emergencies, or food insecurity.
@@ -56,6 +60,16 @@ Direct PANTRY transfers are the stable demo path. If asset setup is not ready, t
 - Stellar Horizon testnet
 - Stellar SDK `rpc` namespace configured for testnet
 - LocalStorage for hackathon persistence
+
+## Network Details
+
+- Network: Stellar testnet
+- Horizon URL: `https://horizon-testnet.stellar.org`
+- RPC URL: `https://soroban-testnet.stellar.org`
+- Asset: PANTRY classic asset
+- Asset issuer: set with `NEXT_PUBLIC_PANTRY_ISSUER_PUBLIC_KEY`
+- Distributor: optional, set with `NEXT_PUBLIC_PANTRY_DISTRIBUTOR_PUBLIC_KEY`
+- Contract IDs: N/A
 
 ## Setup
 
@@ -153,3 +167,11 @@ Beneficiaries need a PANTRY trustline before receiving credits.
 - Privacy-preserving beneficiary IDs
 - Multi-sig campaign treasury
 - Barangay or NGO admin roles
+
+## Team
+
+- CMB - @ayouieEe
+
+## License
+
+MIT
